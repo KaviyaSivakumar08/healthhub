@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <h1 class="dash-title">HealthHub</h1>
+    <p class="dash-subtitle">Monitor BP & Sugar Trends Easily</p>
+
+    <div class="card-grid">
+
+        <a href="/log_health" class="dash-card">
+            <h2>Log Health</h2>
+            <p>Enter daily BP & Sugar values</p>
+        </a>
+
+        <a href="/history" class="dash-card">
+            <h2>History</h2>
+            <p>View previous health records</p>
+        </a>
+
+        <a href="/analytics" class="dash-card">
+            <h2>Analytics</h2>
+            <p>Visualize health trends</p>
+        </a>
+
+        <a href="/logout" class="dash-card logout">
+            <h2>Logout</h2>
+            <p>Exit safely</p>
+        </a>
+
+    </div>
+
+    <p class="disclaimer">
+        ⚠️ This app does NOT provide medical diagnosis.  
+        Consult a doctor if values remain high.
+    </p>
+
+</div>
+
+</body>
+</html>

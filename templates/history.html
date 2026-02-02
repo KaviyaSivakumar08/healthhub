@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2 style="text-align:center;">Health History</h2>
+
+<table>
+<tr>
+    <th>Date</th>
+    <th>BP</th>
+    <th>Sugar</th>
+    <th>Notes</th>
+</tr>
+{% for r in data %}
+<tr>
+    <td>{{ r.date }}</td>
+    <td>{{ r.bp }}</td>
+    <td>{{ r.sugar }}</td>
+    <td>{{ r.notes }}</td>
+</tr>
+{% endfor %}
+</table>
+
+<div style="text-align:center;">
+    <a href="/dashboard">⬅ Back</a>
+</div>
